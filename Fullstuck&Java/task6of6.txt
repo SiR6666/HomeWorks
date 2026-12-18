@@ -1,0 +1,71 @@
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
+
+
+class InsufficientBalanceException extends Exception {
+    public InsufficientBalanceException(String message) {
+        super(message);
+    }
+}
+
+public class Main {
+
+    static HashMap<String, Double> accounts = new HashMap<>();
+
+
+    static ArrayList<String> history = new ArrayList<>();
+
+
+    public static void withdraw(String account, double amount) throws InsufficientBalanceException {
+
+        if (!accounts.containsKey(account)) {
+            history.add("[FAIL] " + account + " -" + amount);
+            throw new IllegalArgumentException("ERROR: Account " + account + " not found");
+        }
+
+        double currentBalance = accounts.get(account);
+
+
+        if (currentBalance < amount) {
+            history.add("[FAIL] " + account + " -" + amount);
+            throw new InsufficientBalanceException("ERROR: Insufficient balance in " + account);
+        }
+
+
+        accounts.put(account, currentBalance - amount);
+        history.add("[OK] " + account + " -" + amount);
+
+        System.out.println("Withdrew " + amount + " from " + account + ". Remaining: " + accounts.get(account));
+    }
+
+    public static void main(String[] args) {
+
+        accounts.put("AZ001", 200.0);
+        accounts.put("AZ002", 100.0);
+
+        try {
+            withdraw("AZ001", 50.0);
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+
+        try {
+            withdraw("AZ002", 500.0);
+        } catch (InsufficientBalanceException e) {
+            System.out.println(e.getMessage());
+        }
+
+        try {
+            withdraw("AZ999", 10.0);
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+
+        
+        System.out.println("\n--- History ---");
+        for (String record : history) {
+            System.out.println(record);
+        }
+    }
+}

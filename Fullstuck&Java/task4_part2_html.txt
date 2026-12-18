@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baku Coffee House</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="header-title">
+      <i class="fa-solid fa-mug-hot logo-icon"></i>
+      <h1>Baku Coffee House</h1>
+    </div>
+    <p class="subtitle">FRESH COFFEE EVERY MORNING SINCE 2010</p>
+  </header>
+
+  <main class="container">
+
+
+    <section class="card">
+      <h2 class="section-title">Part 1 — Font Families</h2>
+
+
+      <div class="font-grid">
+        <div class="font-box">
+          <span class="font-label">"Times New Roman", serif</span>
+          <p class="font-preview times">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+          <span class="font-label">Arial, sans-serif</span>
+          <p class="font-preview arial">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+          <span class="font-label">"Courier New", monospace</span>
+          <p class="font-preview courier">Fresh coffee every morning</p>
+        </div>
+        <div class="font-box">
+          <span class="font-label">Audiowide (Google Font)</span>
+          <p class="font-preview audiowide">Fresh coffee every morning</p>
+        </div>
+      </div>
+
+
+      <h2 class="section-title mt-4">Font Style, Weight & Variant</h2>
+      <div class="style-list">
+        <p class="style-normal">
+          <span class="code-text">font-style: normal</span> — Espresso
+        </p>
+        <p class="style-italic">
+          <span class="code-text">font-style: italic</span> — Espresso
+        </p>
+        <p class="style-bold">
+          <span class="code-text">font-weight: bold</span> — Espresso
+        </p>
+        <p class="style-smallcaps">
+          <span class="code-text">font-variant: small-caps</span> — Espresso
+        </p>
+      </div>
+    </section>
+
+
+    <section class="card">
+      <h2 class="section-title">Part 2 — Our Menu</h2>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="item-info">
+            <i class="fa-solid fa-mug-hot menu-icon"></i>
+            <span>Cappuccino</span>
+          </div>
+          <span class="price">4.50 ₼</span>
+        </li>
+        <li class="menu-item">
+          <div class="item-info">
+            <i class="fa-solid fa-mug-saucer menu-icon"></i>
+            <span>Azerbaijani Tea</span>
+          </div>
+          <span class="price">3.00 ₼</span>
+        </li>
+        <li class="menu-item">
+          <div class="item-info">
+            <i class="fa-solid fa-cake-slice menu-icon"></i>
+            <span>Cheesecake</span>
+          </div>
+          <span class="price">6.00 ₼</span>
+        </li>
+        <li class="menu-item">
+          <div class="item-info">
+            <i class="fa-solid fa-ice-cream menu-icon"></i>
+            <span>Ice Cream</span>
+          </div>
+          <span class="price">3.50 ₼</span>
+        </li>
+      </ul>
+    </section>
+
+
+    <section class="card">
+      <h2 class="section-title">Part 3 — Contact Us</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot contact-icon"></i>
+          <span>28 Nizami Street, Baku</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone contact-icon"></i>
+          <span>+994 12 555 12 12</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope contact-icon"></i>
+          <span>hello@bakucoffee.az</span>
+        </div>
+        <div class="contact-item">
+          <i class="fa-regular fa-clock contact-icon"></i>
+          <span>Every day 08:00 – 22:00</span>
+        </div>
+      </div>
+
+
+      <div class="social-icons">
+        <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

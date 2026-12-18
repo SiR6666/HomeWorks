@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Universitet Təcrübə Portalı</title>
+</head>
+<body>
+
+
+    <h1><b>Universitet seçim portalı</b></h1>
+    <p>Lütfən universitetləri araşdırıb seçim sıranıza görə cədvəldən qeyd edin.</p>
+
+    <hr>
+
+
+    <h2>Universitet məlumatları</h2>
+
+
+    <p>
+        <b>1. Xəzər Universiteti</b>
+        <img src="https://www.google.com/search?sca_esv=d1fb2d6d0c9e48d5&sxsrf=APpeQnuM2XANWYDSDYt40ICQxOCXriN-Ug:1790431786034&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832QGGMdFXpDyzkQgEdtB8w9y513h_dJNevWM0LJgfK9j1lpG7UMbD7aQ-wS9GjSYiQK7WJlAIn2w-PVSn77e4GaFQAFbMVe2DcQxW3t_9TbLij7vdmYVKJZqPVuh6kj4RPS3X1n0FbEdm0qzOfyT8dSdS4DNxhT7EKycRuQ-RFSHUQy27Xw&q=khazar+logo&sa=X&ved=2ahUKEwjniOeUtoyXAxU6m_0HHTCjISsQtKgLegQIFRAB&biw=1366&bih=641&dpr=1#sv=CAMSURoyKhBlLXpqQzc1cWFmTlVIbkNNMg56akM3NXFhZk5VSG5DTToOemdnODNOdEFoZml0Yk0gBCoXCgFzEhBlLXpqQzc1cWFmTlVIbkNNGAEwARgHIILSmlBKCBABGAEgASgB" alt="Khazar Logo" width="30">
+    </p>
+    <p>
+        1991-ci ildə təsis edilmiş, Azərbaycanda ingilis dilli təhsil verən ilk özəl ali təhsil müəssisələrindən biridir. Keyfiyyətli təhsili və beynəlxalq əlaqələri ilə seçilir.
+    </p>
+    <p>
+        <a href="https://khazar.org" target="_blank">Xəzər Universitetinin rəsmi saytı</a>
+    </p>
+
+    <br>
+
+    <!-- 2. BEU -->
+    <p>
+        <b>2. Bakı Mühəndislik Universiteti (BMU)</b>
+        <img src="https://www.google.com/search?sca_esv=d1fb2d6d0c9e48d5&sxsrf=APpeQnu0RFpSqHSoFZwzbTPjdCdlNTqt8w:1790432055326&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832QGGMdFXpDyzkQgEdtB8w9w-GD6PIjvNPpUnrx3WoOVIInBEEy-eiFZv8B5rS4maeBbDRDJJCFbjbN5SCpjfV7jAw4IT2W67KGfDt-PwhONxBlNnQ8uF3e8EjFpzOwIi5pF2Awlk9N5y0gqanI4hOHj8OXOXyurl28IuXHNY-insk6gHSw&q=bmu&sa=X&ved=2ahUKEwjYq5uVt4yXAxXngP0HHXSsB1AQtKgLegQIFxAB&biw=1366&bih=641&dpr=1#sv=CAMSURoyKhBlLWI3azBjdl9NSUVhRlFNMg5iN2swY3ZfTUlFYUZRTToOajZjcTJBRU40b1ZIOU0gBCoXCgFzEhBlLWI3azBjdl9NSUVhRlFNGAEwARgHIMfo35sNSggQARgBIAEoAQ" alt="BEU Logo" width="30">
+    </p>
+    <p>
+        Mühəndislik, texnologiya və iqtisadiyyat sahələrində mütəxəssislər hazırlayan, müasir laboratoriyalara malik dövlət ali təhsil müəssisəsidir.
+    </p>
+    <p>
+        <a href="https://beu.edu.az" target="_blank">BMU rəsmi saytı</a>
+    </p>
+
+    <br>
+
+    <!-- 3. BSU -->
+    <p>
+        <b>3. Bakı Dövlət Universiteti (BDU)</b>
+        <img src="https://www.google.com/search?sca_esv=d1fb2d6d0c9e48d5&sxsrf=APpeQnuw4MAtZQ_Knn6KKyhC9TOg-gQ9Cg:1790431931146&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VTJOOCxW_fyN-Q_ezyf8gLZhoVnym8adqD7lVa5VazpDyhqhJz-EL1EohYDSUG6u-NiX2cgILpnqPvH50MmT1LK_MKlOWH4jh68QzSqLS_rxDb6dJfZA_h8YYrYFRZwnghQYuhblT0Ph7c6YTLiCdCv6rcO&q=bdu&sa=X&ved=2ahUKEwij_f_ZtoyXAxX48LsIHe2xNuQQtKgLegQIFhAB&biw=1366&bih=641&dpr=1#sv=CAMSURoyKhBlLTZlVHZqV2YyaG1MbV9NMg42ZVR2aldmMmhtTG1fTToOdkpxYmdEc2tFX2NPeU0gBCoXCgFzEhBlLTZlVHZqV2YyaG1MbV9NGAEwARgHILfvgIUOSggQARgBIAEoAQ" alt="BDU Logo" width="30">
+    </p>
+    <p>
+        1919-cu ildə təsis olunmuş Azərbaycandakı en qədim və ən böyük ali təhsil müəssisələrindən biridir. Zəngin akademik ənənələrə malikdir.
+    </p>
+    <p>
+        <a href="https://bsu.edu.az" target="_blank">BDU rəsmi saytı</a>
+    </p>
+
+    <hr>
+
+    <!-- Seçim Cədvəli -->
+    <h2>Seçim sıralaması</h2>
+
+    <form>
+        <table border="1">
+            <tr>
+                <th>Universitetlər</th>
+                <th>1-ci seçim</th>
+                <th>2-ci seçim</th>
+                <th>3-cü seçim</th>
+            </tr>
+            <tr>
+                <td>Khazar</td>
+                <td><input type="radio" name="khazar" value="1"></td>
+                <td><input type="radio" name="khazar" value="2"></td>
+                <td><input type="radio" name="khazar" value="3"></td>
+            </tr>
+            <tr>
+                <td>BEU</td>
+                <td><input type="radio" name="beu" value="1"></td>
+                <td><input type="radio" name="beu" value="2"></td>
+                <td><input type="radio" name="beu" value="3"></td>
+            </tr>
+            <tr>
+                <td>BSU</td>
+                <td><input type="radio" name="bdu" value="1"></td>
+                <td><input type="radio" name="bdu" value="2"></td>
+                <td><input type="radio" name="bdu" value="3"></td>
+            </tr>
+        </table>
+
+        <br>
+        <button type="submit">Təsdiqlə (Submit)</button>
+    </form>
+
+</body>
+</html>

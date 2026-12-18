@@ -1,0 +1,35 @@
+import java.util.ArrayList;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        
+        ArrayList<String> students = new ArrayList<>();
+        students.add("Leyla");
+        students.add("Anar");
+        students.add("Elvin");
+        students.add("Aysel");
+        students.add("Nigar");
+
+        Scanner scanner = new Scanner(System.in);
+
+        try {
+        
+            System.out.print("Enter index: ");
+            int index = scanner.nextInt();
+
+            
+            System.out.println("Result: " + students.get(index));
+
+        } catch (IndexOutOfBoundsException e) {
+            
+            System.out.println("No such index. Enter a number between 0 and 4.");
+        } catch (InputMismatchException e) {
+            
+            System.out.println("Please enter a valid number.");
+        } finally {
+            scanner.close();
+        }
+    }
+}

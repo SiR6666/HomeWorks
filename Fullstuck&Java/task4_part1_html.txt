@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model & Outline Workshop</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CSS Box Model & Outline Workshop</h1>
+
+        <section class="workshop-section">
+            <h2>Part 1 — Outline Styles</h2>
+            <div class="outline-grid">
+                <div class="outline-box dotted">dotted</div>
+                <div class="outline-box dashed">dashed</div>
+                <div class="outline-box solid">solid</div>
+                <div class="outline-box double">double</div>
+                <div class="outline-box groove">groove</div>
+                <div class="outline-box ridge">ridge</div>
+                <div class="outline-box inset">inset</div>
+                <div class="outline-box outset">outset</div>
+            </div>
+        </section>
+
+        <section class="workshop-section">
+            <h2>Part 2 — Box Model</h2>
+            <div class="box-model-container">
+                <div class="box-margin">
+                    <div class="box-border">
+                        <div class="box-padding">
+                            <div class="box-content">Content 300 × 80</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="box-formula">Total width = 20 + 5 + 25 + 300 + 25 + 5 + 20 = 400px</p>
+        </section>
+
+        <section class="workshop-section">
+            <h2>Part 3 — Team Cards</h2>
+            <div class="cards-grid">
+                <div class="card card-solid">
+                    <div class="avatar">AL</div>
+                    <h3>Aysel Aliyeva</h3>
+                    <p class="role">Frontend Developer</p>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="card card-dashed">
+                    <div class="avatar">RM</div>
+                    <h3>Rashad Mammadov</h3>
+                    <p class="role">UI / UX Designer</p>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="card card-dotted">
+                    <div class="avatar">NH</div>
+                    <h3>Nigar Hasanova</h3>
+                    <p class="role">Backend Developer</p>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

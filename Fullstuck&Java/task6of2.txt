@@ -1,0 +1,37 @@
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+
+        String[] data = {"12", "7", "abc", "20", "3.5", "9"};
+
+
+        ArrayList<Integer> numbers = new ArrayList<>();
+
+        int sum = 0;
+
+
+        for (String item : data) {
+            try {
+
+                int number = Integer.parseInt(item);
+
+
+                numbers.add(number);
+                sum += number;
+
+            } catch (NumberFormatException e) {
+
+                System.out.println("Buraxıldı (Skipped): " + item);
+            }
+        }
+
+
+        System.out.println("Siyahı (List): " + numbers);
+        System.out.println("Cəm (Sum): " + sum);
+
+        
+        double average = (double) sum / numbers.size();
+        System.out.println("Ədədi orta (Average): " + average);
+    }
+}

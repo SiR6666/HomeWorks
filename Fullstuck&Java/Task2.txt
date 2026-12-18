@@ -1,0 +1,22 @@
+<h2>Haqqımda</h2>
+
+<!-- Profil Bölməsi -->
+<div class="profile-section">
+  <h3>Profil</h3>
+  <p>Mən HTML və CSS öyrənən bir tələbəyəm.</p>
+</div>
+
+<!-- Bacarıqlar Bölməsi -->
+<div class="skills-section">
+  <h3>Bacarıqlar</h3>
+  <ul>
+    <li>HTML5</li>
+    <li>CSS3</li>
+  </ul>
+</div>
+
+<!-- Əlaqə Bölməsi -->
+<div class="contact-section">
+  <h3>Əlaqə</h3>
+  <p>Email: misal@domain.com</p>
+</div>

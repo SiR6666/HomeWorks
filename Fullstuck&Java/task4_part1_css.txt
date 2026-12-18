@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #222;
+}
+
+.workshop-section {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.workshop-section h2 {
+    font-size: 16px;
+    color: #00875a;
+    border-left: 3px solid #00875a;
+    padding-left: 8px;
+    margin-bottom: 20px;
+}
+
+.outline-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.outline-box {
+    background-color: #e2edeb;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #222;
+    outline-width: 3px;
+    outline-color: #00875a;
+}
+
+.dotted { outline-style: dotted; }
+.dashed { outline-style: dashed; }
+.solid { outline-style: solid; }
+.double { outline-style: double; outline-width: 4px; }
+.groove { outline-style: groove; }
+.ridge { outline-style: ridge; }
+.inset { outline-style: inset; }
+.outset { outline-style: outset; }
+
+.box-model-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.box-margin {
+    background-color: #f3c39d;
+    padding: 20px;
+}
+
+.box-border {
+    background-color: #333;
+    padding: 5px;
+}
+
+.box-padding {
+    background-color: #c2d69b;
+    padding: 25px;
+}
+
+.box-content {
+    background-color: #72a0b3;
+    width: 300px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font-weight: bold;
+}
+
+.box-formula {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #f8f8f8;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.card-solid {
+    border: 3px solid #00875a;
+}
+
+.card-dashed {
+    border: 2px dashed #20639b;
+}
+
+.card-dotted {
+    border: 2px dotted #e58100;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    background-color: #222;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.role {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.follow-btn {
+    background-color: #fff;
+    border: 1px solid #cc0055;
+    color: #222;
+    padding: 8px 30px;
+    cursor: pointer;
+    font-size: 13px;
+    outline: 2px solid #cc0055;
+    outline-offset: 2px;
+}

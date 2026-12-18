@@ -1,0 +1,82 @@
+
+
+
+public class Main {
+    public static void main(String[] args) {
+        // Tələbə Sinfi
+        class Student {
+            private String name;
+            private int id;
+            private double gpa;
+
+            public Student(String name, int id, double gpa) {
+                this.name = name;
+                this.id = id;
+                this.gpa = gpa;
+            }
+            // Məlumatları ekrana çıxaran metod
+            public void displayInfo() {
+                System.out.println("Ad: " + name);
+                System.out.println("ID: " + id);
+                System.out.println("GPA: " + gpa);
+            }
+        }
+
+
+        public class Main {
+            public static void main(String[] args) {
+                //task1
+                Student student1 = new Student("Leyla Məmmədova", 2024, 3.85);
+
+                System.out.println("Tələbə məlumatları:");
+                student1.displayInfo();
+                // case 1
+                String name="Name";
+                int quantuty=20;
+                double unit_price=5.7;
+                boolean stock=true;
+                System.out.println(name);
+                System.out.println(quantuty);
+                System.out.println(unit_price);
+                System.out.println(stock);
+
+
+        /*case 2
+        double d=7.9;
+        int casted=(int) d;
+        long rounded=Math.round(d);
+        System.out.println(casted);
+        System.out.println(rounded);
+        //case 3
+        byte b=(byte) 130;
+        System.out.println(b);
+        //3.1 den
+        int  seconds=4000;
+        int hours=seconds/3600;
+        int minutes=(seconds%3600)/60;
+        System.out.println(hours+ minutes+hours);
+        //3.3 den
+        int c=37;
+        double f =c*9/5+32;
+        System.out.println(f);
+        */
+        /*4.1
+        String email = "ada.lovelace@example.com";
+        int at = email.indexOf("@");
+        String username = email.substring(0, at);
+        String domain = email.substring(at + 1);
+        System.out.println(username);
+        System.out.println(domain);
+
+        String word = "Level";
+        boolean isPalindrome = word.equalsIgnoreCase(new StringBuilder(word).reverse().toString());
+        System.out.println(isPalindrome);
+
+        String item = "Alma";
+        double price = 2.50;
+        System.out.printf("%-12s %8.2f\n", item, price);*/
+            }
+        }
+
+    }
+}

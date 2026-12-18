@@ -1,0 +1,49 @@
+import java.util.HashMap;
+
+
+class WordCounter {
+    
+    
+    public static void countWords(String sentence) {
+        
+        if (sentence == null || sentence.trim().isEmpty()) {
+            throw new IllegalArgumentException("Cümlə boş və ya null ola bilməz!");
+        }
+
+
+        String[] words = sentence.split(" ");
+        
+        
+        HashMap<String, Integer> wordCountMap = new HashMap<>();
+
+        
+        for (String word : words) {
+            
+            if (wordCountMap.containsKey(word)) {
+                wordCountMap.put(word, wordCountMap.get(word) + 1);
+            } else {
+                wordCountMap.put(word, 1);
+            }
+        }
+
+        
+        for (String key : wordCountMap.keySet()) {
+            System.out.println(key + " -> " + wordCountMap.get(key));
+        }
+    }
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+        String sentence = "java is fun and java is powerful";
+        
+        try {
+            
+            WordCounter.countWords(sentence);
+            
+        } catch (IllegalArgumentException e) {
+            System.out.println("Xəta: " + e.getMessage());
+        }
+    }
+}

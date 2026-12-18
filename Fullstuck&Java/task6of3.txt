@@ -1,0 +1,42 @@
+import java.util.HashMap;
+
+
+class PhoneBookManager {
+   
+    static HashMap<String, String> phoneBook = new HashMap<>();
+
+    
+    public static String findPhone(String name) {
+        if (!phoneBook.containsKey(name)) {
+            throw new IllegalArgumentException("Contact not found: " + name);
+        }
+        return phoneBook.get(name);
+    }
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+        
+        PhoneBookManager.phoneBook.put("Aysel", "050-123-45-67");
+        PhoneBookManager.phoneBook.put("Leyla", "055-987-65-43");
+        PhoneBookManager.phoneBook.put("Anar", "070-555-44-33");
+        PhoneBookManager.phoneBook.put("Elvin", "051-222-11-00");
+
+        
+        try {
+            String number = PhoneBookManager.findPhone("Aysel");
+            System.out.println("Aysel: " + number);
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
+
+        
+        try {
+            String number = PhoneBookManager.findPhone("Murad");
+            System.out.println("Murad: " + number);
+        } catch (IllegalArgumentException e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+    }
+}

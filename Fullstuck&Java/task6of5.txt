@@ -1,0 +1,31 @@
+import java.util.HashMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        
+        HashMap<String, Integer> warehouse = new HashMap<>();
+        warehouse.put("apple", 50);
+        warehouse.put("pear", 0);
+        warehouse.put("banana", 30);
+
+       
+        for (Map.Entry<String, Integer> entry : warehouse.entrySet()) {
+            String product = entry.getKey();
+            int quantity = entry.getValue();
+
+            try {
+                
+                int result = 100 / quantity;
+                System.out.println(product + ": " + result);
+
+            } catch (ArithmeticException e) {
+                
+                System.out.println(product + ": quantity is zero, cannot calculate");
+            } finally {
+               
+                System.out.println(product + " checked");
+            }
+        }
+    }
+}
